@@ -64,8 +64,8 @@ ___
 ## Android
 
 - install [**Evertech Sandbox**](https://play.google.com/store/apps/details?id=com.evertechsandbox) and [**Termux**]()
-- give **Termux** "full file access" permission
-- in **Termux** app, run this command
+- give **Termux** "full file access" permission in Settings.
+- in **Termux** app, navigate to the target folder
 
 ```sh
 cd "/storage/emulated/0/Android/data/com.evertechsandbox/files/mods/"
