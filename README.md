@@ -59,28 +59,22 @@ ___
 
 ## move it
 
-### Android
+# target
 
-**Termux** can't access to:
+## Android
 
-```gitignore
-/storage/emulated/0/Android/data/
-```
+- install [**Evertech Sandbox**](https://play.google.com/store/apps/details?id=com.evertechsandbox) and [**Termux**]()
+- give **Termux** "full file access" permission
+- in **Termux** app, run this command
 
-so, you should use **ZArchiver** instead.
-
-- make sure [**Evertech Sandbox**](https://play.google.com/store/apps/details?id=com.evertechsandbox) and [**ZArchiver**](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) are installed
-- give **ZArchiver** file management permission
-- in **ZArchiver** app, bring the ZIP file to this directory:
-
-```gitignore
-/storage/emulated/0/Android/data/com.evertechsandbox/files/mods/
+```sh
+cd "/storage/emulated/0/Android/data/com.evertechsandbox/files/mods/"
 ```
 
 - extract the ZIP file
-- (optional) remove the ZIP file to save memory storage
+- (optional) remove the ZIP file, to save memory storage
 
-### Windows
+## Windows
 
 - make sure [**Evertech Sandbox**](https://vitsum.itch.io/evertech-sandbox) is installed
 - in **File Explorer** app, bring the ZIP file to this directory:
